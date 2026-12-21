@@ -61,6 +61,8 @@ define apparmor::profile (
   $post_cmd     = undef,
 ) {
 
+  warning("puppet-apparmor is deprecated: use sunet::apparmor::profile from puppet-sunet (${name})")
+
   $apparmor_d = $apparmor::apparmor_d
 
   if ($local_only == true) {

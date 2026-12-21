@@ -28,6 +28,8 @@
 #
 class apparmor {
 
+  warning('puppet-apparmor is deprecated: use sunet::apparmor from puppet-sunet')
+
   ensure_resource('package','apparmor', { ensure => present })
   ensure_resource('service','apparmor', { ensure => running })
 
